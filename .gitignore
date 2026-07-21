@@ -1,0 +1,7 @@
+//Files
+*.user
+
+//Folders
+bin/
+bin-int/
+.vs/

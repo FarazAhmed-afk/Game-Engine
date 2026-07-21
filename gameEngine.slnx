@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="Sandbox/Sandbox.vcxproj" Id="295a353d-3e44-4676-abd6-c4f7c98742fe" />
+  <Project Path="gameEngine/gameEngine.vcxproj" Id="a81010e2-d155-4f86-a454-72df6b00b866" />
+</Solution>
